@@ -15,6 +15,6 @@ You also need to trust bintray.com's gpg key...
 Then update and install...
 
     sudo apt-get update
-    sudo apt-get install etcher
+    sudo apt-get install etcher-electron
 
-Launch Etcher from the desktop menu or run `etcher-ui`.
+Launch Etcher from the desktop menu or run `etcher-electron`.
